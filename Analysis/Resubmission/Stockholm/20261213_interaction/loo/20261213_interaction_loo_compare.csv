@@ -1,0 +1,21 @@
+"group","n","spec","reference","elpd_diff","se_diff"
+"all",5741,"mvt_labels_out","mvt_labels_out_interaction",-91.038918235063,15.0476131786762
+"all",5741,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
+"unlabelled",4100,"mvt_labels_out","mvt_labels_out_interaction",-30.3118924255889,10.631616548103
+"unlabelled",4100,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
+"labelled",1641,"mvt_labels_out","mvt_labels_out_interaction",-60.727025809474,10.603222442079
+"labelled",1641,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
+"batch_200702",1091,"mvt_labels_out","mvt_labels_out_interaction",-1.24950465799178,1.9316261421123
+"batch_200702",1091,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
+"batch_200923",1070,"mvt_labels_out","mvt_labels_out_interaction",-19.5739879403008,8.54593370426851
+"batch_200923",1070,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
+"batch_201007",365,"mvt_labels_out","mvt_labels_out_interaction",-20.3024091872285,5.95930963985641
+"batch_201007",365,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
+"batch_201216",1396,"mvt_labels_out","mvt_labels_out_interaction",-3.21792628705488,4.82270131639818
+"batch_201216",1396,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
+"batch_Blood Donors",895,"mvt_labels_out","mvt_labels_out_interaction",-7.29872443269638,3.69355188467233
+"batch_Blood Donors",895,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
+"batch_COVID+",129,"mvt_labels_out","mvt_labels_out_interaction",-40.3294578250426,8.00771072415476
+"batch_COVID+",129,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
+"batch_Pregnant volunteers",795,"mvt_labels_out","mvt_labels_out_interaction",0.933092095251994,1.03313517099051
+"batch_Pregnant volunteers",795,"mvt_labels_out_interaction","mvt_labels_out_interaction",0,0
