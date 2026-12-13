@@ -1,0 +1,8 @@
+"case","mcmc_status","held_class","min_rate","rate_fail","shift_contrasts","shift_fail"
+"neg_200702","converged","negative",1,FALSE,8,1
+"neg_200923","converged","negative",0.971428571428571,TRUE,8,1
+"neg_201216","converged","negative",0.98469387755102,FALSE,2,2
+"neg_BloodDonors","converged","negative",1,FALSE,8,1
+"neg_PregnantVolunteers","converged","negative",0.996610169491525,FALSE,8,1
+"pos_201007","converged","positive",1,FALSE,0,0
+"pos_COVIDplus","converged","positive",1,FALSE,0,0

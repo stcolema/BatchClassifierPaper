@@ -1,0 +1,9 @@
+Design B, case neg_200923: 70 rows held out (seed 90020002)
+Found7batches
+Adjusting for0covariate(s) or covariate level(s)
+Standardizing Data across genes
+Fitting L/S model and finding priors
+Finding parametric adjustments
+Adjusting the Data
+
+  converged, R-hat 1.001 / 1.001, ESS 1621 / 1392, 943 s
