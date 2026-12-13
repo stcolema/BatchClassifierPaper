@@ -1,0 +1,9 @@
+Design A, case 1: 411 rows held out (seed 90010001)
+Found7batches
+Adjusting for0covariate(s) or covariate level(s)
+Standardizing Data across genes
+Fitting L/S model and finding priors
+Finding parametric adjustments
+Adjusting the Data
+
+  converged, R-hat 1.001 / 1.001, ESS 1421 / 1399, 925 s
