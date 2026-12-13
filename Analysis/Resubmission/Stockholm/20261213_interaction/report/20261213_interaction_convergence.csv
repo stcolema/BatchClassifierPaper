@@ -1,0 +1,3 @@
+"spec","status","chains_kept","rhat_ll","ess_ll","rhat_theta","ess_theta","n_iter","thin","minutes","batchmix","batchmix_sha"
+"mvt_labels_out","converged","1 2 3 4",1.00317909372375,1419.80507677715,1.00296828114316,1341.4697021856,50000,50,13.60235,"3.0.0","975b239"
+"mvt_labels_out_interaction","partial","1 2 3",1.00643677757697,557.60046717722,1.00130886785148,857.009072711324,50000,50,14.84725,"3.0.0","975b239"

@@ -1,0 +1,3 @@
+"spec","batches","n","distance_observed","distance_shift_mean","distance_shift_lower","distance_shift_upper","distance_full_mean","distance_full_lower","distance_full_upper","sd_ratio_spike","sd_ratio_rbd"
+"mvt_labels_out","Blood Donors vs Pregnant volunteers","22 vs 2",0.292198119554219,0.278932108959335,0.246087288836858,0.308687508436148,0.182255531925883,0.118610772747272,0.249839952400523,0.499384369092541,0.656768599044309
+"mvt_labels_out_interaction","Blood Donors vs Pregnant volunteers","22 vs 2",0.292198119554219,0.194731047467511,0.0607073037474152,0.40362814796285,0.144352100248137,0.0102603637968376,0.379217909285979,0.504724522308847,0.659892706498155

@@ -1,0 +1,326 @@
+"method","population","week","n","mean_probability","hard_share"
+"LR","Blood donors","14",100,0.0100000014441101,0.01
+"LR","Blood donors","17",100,0.0600000000000002,0.06
+"LR","Blood donors","18",100,0.0300000000000002,0.03
+"LR","Blood donors","19",100,0.089992140897867,0.09
+"LR","Blood donors","20",100,0.0899999939175989,0.09
+"LR","Blood donors","21",100,0.0602344856007464,0.06
+"LR","Blood donors","22",100,0.0599999715662397,0.06
+"LR","Blood donors","23",100,0.111041108276616,0.11
+"LR","Blood donors","24",100,0.0500000000000002,0.05
+"LR","Blood donors","25",100,0.0699999999793262,0.07
+"LR","Blood donors","30",100,0.162192613568912,0.16
+"LR","Blood donors","31",100,0.0900000000000002,0.09
+"LR","Blood donors","32",100,0.140826105160551,0.14
+"LR","Blood donors","33",100,0.126959213389068,0.13
+"LR","Blood donors","34",100,0.190313258274284,0.19
+"LR","Blood donors","45",100,0.170125723735256,0.17
+"LR","Blood donors","46",100,0.281106912198778,0.28
+"LR","Blood donors","47",100,0.22000008510806,0.22
+"LR","Blood donors","48",100,0.17985850672125,0.18
+"LR","Blood donors","49",100,0.130217194873631,0.13
+"LR","Blood donors","50",100,0.17000500587076,0.17
+"LR","Blood donors","overall",2100,0.11870820574205,0.118571428571429
+"LR","Pregnant volunteers","17",100,0.0399937101821625,0.04
+"LR","Pregnant volunteers","18",100,0.0710879137502806,0.07
+"LR","Pregnant volunteers","19",100,0.0800000000000002,0.08
+"LR","Pregnant volunteers","20",100,0.0699967795370196,0.07
+"LR","Pregnant volunteers","21",100,0.0900000000045147,0.09
+"LR","Pregnant volunteers","22",100,0.0200000001595126,0.02
+"LR","Pregnant volunteers","23",100,0.0868719571669789,0.09
+"LR","Pregnant volunteers","24",100,0.0900000000000002,0.09
+"LR","Pregnant volunteers","25",100,0.0800000000000002,0.08
+"LR","Pregnant volunteers","30",100,0.168986394257577,0.17
+"LR","Pregnant volunteers","31",100,0.110000000550199,0.11
+"LR","Pregnant volunteers","32",100,0.120040674460618,0.12
+"LR","Pregnant volunteers","33",100,0.100000000018251,0.1
+"LR","Pregnant volunteers","34",100,0.1099999999979,0.11
+"LR","Pregnant volunteers","45",100,0.0802947783849812,0.08
+"LR","Pregnant volunteers","46",100,0.0581280792178238,0.06
+"LR","Pregnant volunteers","47",100,0.090018434560879,0.09
+"LR","Pregnant volunteers","48",100,0.139906001315673,0.14
+"LR","Pregnant volunteers","49",100,0.129999751648296,0.13
+"LR","Pregnant volunteers","50",100,0.189544508119001,0.19
+"LR","Pregnant volunteers","overall",2000,0.0962434491665835,0.0965
+"LR","Combined","14",100,0.0100000014441101,0.01
+"LR","Combined","17",200,0.0499968550910814,0.05
+"LR","Combined","18",200,0.0505439568751404,0.05
+"LR","Combined","19",200,0.0849960704489336,0.085
+"LR","Combined","20",200,0.0799983867273092,0.08
+"LR","Combined","21",200,0.0751172428026305,0.075
+"LR","Combined","22",200,0.0399999858628762,0.04
+"LR","Combined","23",200,0.0989565327217973,0.1
+"LR","Combined","24",200,0.0700000000000002,0.07
+"LR","Combined","25",200,0.0749999999896632,0.075
+"LR","Combined","30",200,0.165589503913244,0.165
+"LR","Combined","31",200,0.1000000002751,0.1
+"LR","Combined","32",200,0.130433389810584,0.13
+"LR","Combined","33",200,0.11347960670366,0.115
+"LR","Combined","34",200,0.150156629136092,0.15
+"LR","Combined","45",200,0.125210251060118,0.125
+"LR","Combined","46",200,0.169617495708301,0.17
+"LR","Combined","47",200,0.155009259834469,0.155
+"LR","Combined","48",200,0.159882254018461,0.16
+"LR","Combined","49",200,0.130108473260964,0.13
+"LR","Combined","50",200,0.179774756994881,0.18
+"LR","Combined","overall",4100,0.107749787900359,0.10780487804878
+"SVM","Blood donors","14",100,0.0108154531927239,0.01
+"SVM","Blood donors","17",100,0.0608562192296323,0.06
+"SVM","Blood donors","18",100,0.0312355953529446,0.03
+"SVM","Blood donors","19",100,0.0853815569038932,0.08
+"SVM","Blood donors","20",100,0.0485846382099869,0.04
+"SVM","Blood donors","21",100,0.0323833203262642,0.04
+"SVM","Blood donors","22",100,0.0511431755050045,0.05
+"SVM","Blood donors","23",100,0.103146569620049,0.1
+"SVM","Blood donors","24",100,0.0414948608099358,0.04
+"SVM","Blood donors","25",100,0.0543921320334751,0.06
+"SVM","Blood donors","30",100,0.122381982984233,0.12
+"SVM","Blood donors","31",100,0.0801456021276577,0.08
+"SVM","Blood donors","32",100,0.0935810850226544,0.09
+"SVM","Blood donors","33",100,0.121039199911037,0.12
+"SVM","Blood donors","34",100,0.138185306866193,0.13
+"SVM","Blood donors","45",100,0.171217724783586,0.17
+"SVM","Blood donors","46",100,0.247225811348647,0.24
+"SVM","Blood donors","47",100,0.21512815760426,0.22
+"SVM","Blood donors","48",100,0.167298413596497,0.17
+"SVM","Blood donors","49",100,0.116575951471452,0.11
+"SVM","Blood donors","50",100,0.139505155484109,0.14
+"SVM","Blood donors","overall",2100,0.101510376780202,0.1
+"SVM","Pregnant volunteers","17",100,0.0364328264822674,0.04
+"SVM","Pregnant volunteers","18",100,0.0610134392288486,0.06
+"SVM","Pregnant volunteers","19",100,0.0806048063546114,0.08
+"SVM","Pregnant volunteers","20",100,0.0533314333834174,0.05
+"SVM","Pregnant volunteers","21",100,0.0910197178279152,0.09
+"SVM","Pregnant volunteers","22",100,0.0199830472902469,0.02
+"SVM","Pregnant volunteers","23",100,0.0621954262399381,0.06
+"SVM","Pregnant volunteers","24",100,0.0888716332833961,0.09
+"SVM","Pregnant volunteers","25",100,0.0617906118671963,0.06
+"SVM","Pregnant volunteers","30",100,0.107044815058879,0.1
+"SVM","Pregnant volunteers","31",100,0.0891184886095876,0.09
+"SVM","Pregnant volunteers","32",100,0.0700618466495738,0.07
+"SVM","Pregnant volunteers","33",100,0.0887817089404264,0.09
+"SVM","Pregnant volunteers","34",100,0.0820585088904994,0.08
+"SVM","Pregnant volunteers","45",100,0.0608207884109705,0.06
+"SVM","Pregnant volunteers","46",100,0.0378536071640557,0.03
+"SVM","Pregnant volunteers","47",100,0.0863722066925732,0.09
+"SVM","Pregnant volunteers","48",100,0.113687561081082,0.11
+"SVM","Pregnant volunteers","49",100,0.104884362280952,0.1
+"SVM","Pregnant volunteers","50",100,0.169899365355489,0.17
+"SVM","Pregnant volunteers","overall",2000,0.0782913100545963,0.077
+"SVM","Combined","14",100,0.0108154531927239,0.01
+"SVM","Combined","17",200,0.0486445228559498,0.05
+"SVM","Combined","18",200,0.0461245172908966,0.045
+"SVM","Combined","19",200,0.0829931816292523,0.08
+"SVM","Combined","20",200,0.0509580357967021,0.045
+"SVM","Combined","21",200,0.0617015190770897,0.065
+"SVM","Combined","22",200,0.0355631113976257,0.035
+"SVM","Combined","23",200,0.0826709979299934,0.08
+"SVM","Combined","24",200,0.0651832470466659,0.065
+"SVM","Combined","25",200,0.0580913719503357,0.06
+"SVM","Combined","30",200,0.114713399021556,0.11
+"SVM","Combined","31",200,0.0846320453686226,0.085
+"SVM","Combined","32",200,0.0818214658361141,0.08
+"SVM","Combined","33",200,0.104910454425732,0.105
+"SVM","Combined","34",200,0.110121907878346,0.105
+"SVM","Combined","45",200,0.116019256597278,0.115
+"SVM","Combined","46",200,0.142539709256351,0.135
+"SVM","Combined","47",200,0.150750182148417,0.155
+"SVM","Combined","48",200,0.140492987338789,0.14
+"SVM","Combined","49",200,0.110730156876202,0.105
+"SVM","Combined","50",200,0.154702260419799,0.155
+"SVM","Combined","overall",4100,0.0901840027677113,0.088780487804878
+"RF","Blood donors","14",100,0.00998,0.01
+"RF","Blood donors","17",100,0.0597,0.06
+"RF","Blood donors","18",100,0.02998,0.03
+"RF","Blood donors","19",100,0.09094,0.09
+"RF","Blood donors","20",100,0.08164,0.08
+"RF","Blood donors","21",100,0.06496,0.07
+"RF","Blood donors","22",100,0.05524,0.06
+"RF","Blood donors","23",100,0.10644,0.11
+"RF","Blood donors","24",100,0.04906,0.05
+"RF","Blood donors","25",100,0.06208,0.06
+"RF","Blood donors","30",100,0.14892,0.15
+"RF","Blood donors","31",100,0.08246,0.09
+"RF","Blood donors","32",100,0.12436,0.12
+"RF","Blood donors","33",100,0.12846,0.13
+"RF","Blood donors","34",100,0.1825,0.2
+"RF","Blood donors","45",100,0.16894,0.17
+"RF","Blood donors","46",100,0.27592,0.28
+"RF","Blood donors","47",100,0.20642,0.22
+"RF","Blood donors","48",100,0.17348,0.18
+"RF","Blood donors","49",100,0.12384,0.13
+"RF","Blood donors","50",100,0.1638,0.17
+"RF","Blood donors","overall",2100,0.113767619047619,0.117142857142857
+"RF","Pregnant volunteers","17",100,0.0298,0.03
+"RF","Pregnant volunteers","18",100,0.06332,0.06
+"RF","Pregnant volunteers","19",100,0.08,0.08
+"RF","Pregnant volunteers","20",100,0.0666,0.07
+"RF","Pregnant volunteers","21",100,0.0902,0.09
+"RF","Pregnant volunteers","22",100,0.02,0.02
+"RF","Pregnant volunteers","23",100,0.07516,0.08
+"RF","Pregnant volunteers","24",100,0.0901,0.09
+"RF","Pregnant volunteers","25",100,0.07552,0.08
+"RF","Pregnant volunteers","30",100,0.14746,0.16
+"RF","Pregnant volunteers","31",100,0.10016,0.1
+"RF","Pregnant volunteers","32",100,0.10744,0.12
+"RF","Pregnant volunteers","33",100,0.10728,0.11
+"RF","Pregnant volunteers","34",100,0.09806,0.11
+"RF","Pregnant volunteers","45",100,0.06676,0.07
+"RF","Pregnant volunteers","46",100,0.03632,0.03
+"RF","Pregnant volunteers","47",100,0.08454,0.09
+"RF","Pregnant volunteers","48",100,0.11838,0.12
+"RF","Pregnant volunteers","49",100,0.1218,0.12
+"RF","Pregnant volunteers","50",100,0.1827,0.19
+"RF","Pregnant volunteers","overall",2000,0.08808,0.091
+"RF","Combined","14",100,0.00998,0.01
+"RF","Combined","17",200,0.04475,0.045
+"RF","Combined","18",200,0.04665,0.045
+"RF","Combined","19",200,0.08547,0.085
+"RF","Combined","20",200,0.07412,0.075
+"RF","Combined","21",200,0.07758,0.08
+"RF","Combined","22",200,0.03762,0.04
+"RF","Combined","23",200,0.0908,0.095
+"RF","Combined","24",200,0.06958,0.07
+"RF","Combined","25",200,0.0688,0.07
+"RF","Combined","30",200,0.14819,0.155
+"RF","Combined","31",200,0.09131,0.095
+"RF","Combined","32",200,0.1159,0.12
+"RF","Combined","33",200,0.11787,0.12
+"RF","Combined","34",200,0.14028,0.155
+"RF","Combined","45",200,0.11785,0.12
+"RF","Combined","46",200,0.15612,0.155
+"RF","Combined","47",200,0.14548,0.155
+"RF","Combined","48",200,0.14593,0.15
+"RF","Combined","49",200,0.12282,0.125
+"RF","Combined","50",200,0.17325,0.18
+"RF","Combined","overall",4100,0.101237073170732,0.104390243902439
+"LR scaled","Blood donors","14",100,0.0708900498216259,0.02
+"LR scaled","Blood donors","17",100,0.113696151837957,0.06
+"LR scaled","Blood donors","18",100,0.0948976450263785,0.03
+"LR scaled","Blood donors","19",100,0.17367403312894,0.13
+"LR scaled","Blood donors","20",100,0.146844103731964,0.1
+"LR scaled","Blood donors","21",100,0.122687649190432,0.08
+"LR scaled","Blood donors","22",100,0.122903246332465,0.07
+"LR scaled","Blood donors","23",100,0.167456138368635,0.12
+"LR scaled","Blood donors","24",100,0.0932434064495838,0.07
+"LR scaled","Blood donors","25",100,0.12119885641933,0.08
+"LR scaled","Blood donors","30",100,0.177475597270791,0.17
+"LR scaled","Blood donors","31",100,0.11656471315942,0.09
+"LR scaled","Blood donors","32",100,0.162769626375445,0.14
+"LR scaled","Blood donors","33",100,0.15691157802145,0.12
+"LR scaled","Blood donors","34",100,0.211677809665168,0.19
+"LR scaled","Blood donors","45",100,0.199298568076415,0.17
+"LR scaled","Blood donors","46",100,0.291240995088222,0.28
+"LR scaled","Blood donors","47",100,0.226160340910516,0.22
+"LR scaled","Blood donors","48",100,0.188715590683647,0.18
+"LR scaled","Blood donors","49",100,0.150511801767152,0.13
+"LR scaled","Blood donors","50",100,0.192567013833663,0.17
+"LR scaled","Blood donors","overall",2100,0.157208805483771,0.124761904761905
+"LR scaled","Pregnant volunteers","17",100,0.0975181201390132,0.04
+"LR scaled","Pregnant volunteers","18",100,0.150367535021274,0.08
+"LR scaled","Pregnant volunteers","19",100,0.138947539401438,0.09
+"LR scaled","Pregnant volunteers","20",100,0.121699143452517,0.07
+"LR scaled","Pregnant volunteers","21",100,0.154329332372255,0.11
+"LR scaled","Pregnant volunteers","22",100,0.0915678250194424,0.03
+"LR scaled","Pregnant volunteers","23",100,0.125239682824744,0.09
+"LR scaled","Pregnant volunteers","24",100,0.175487890842537,0.1
+"LR scaled","Pregnant volunteers","25",100,0.133472782416692,0.08
+"LR scaled","Pregnant volunteers","30",100,0.174976604552063,0.15
+"LR scaled","Pregnant volunteers","31",100,0.145042351193646,0.11
+"LR scaled","Pregnant volunteers","32",100,0.141501800892225,0.13
+"LR scaled","Pregnant volunteers","33",100,0.148964085960955,0.1
+"LR scaled","Pregnant volunteers","34",100,0.142616444903648,0.11
+"LR scaled","Pregnant volunteers","45",100,0.110912945214747,0.08
+"LR scaled","Pregnant volunteers","46",100,0.0894130098871163,0.06
+"LR scaled","Pregnant volunteers","47",100,0.105635912666797,0.1
+"LR scaled","Pregnant volunteers","48",100,0.156067840015534,0.14
+"LR scaled","Pregnant volunteers","49",100,0.157876365579905,0.13
+"LR scaled","Pregnant volunteers","50",100,0.211608493116819,0.18
+"LR scaled","Pregnant volunteers","overall",2000,0.138662285273668,0.099
+"LR scaled","Combined","14",100,0.0708900498216259,0.02
+"LR scaled","Combined","17",200,0.105607135988485,0.05
+"LR scaled","Combined","18",200,0.122632590023826,0.055
+"LR scaled","Combined","19",200,0.156310786265189,0.11
+"LR scaled","Combined","20",200,0.13427162359224,0.085
+"LR scaled","Combined","21",200,0.138508490781344,0.095
+"LR scaled","Combined","22",200,0.107235535675954,0.05
+"LR scaled","Combined","23",200,0.146347910596689,0.105
+"LR scaled","Combined","24",200,0.134365648646061,0.085
+"LR scaled","Combined","25",200,0.127335819418011,0.08
+"LR scaled","Combined","30",200,0.176226100911427,0.16
+"LR scaled","Combined","31",200,0.130803532176533,0.1
+"LR scaled","Combined","32",200,0.152135713633835,0.135
+"LR scaled","Combined","33",200,0.152937831991203,0.11
+"LR scaled","Combined","34",200,0.177147127284408,0.15
+"LR scaled","Combined","45",200,0.155105756645581,0.125
+"LR scaled","Combined","46",200,0.190327002487669,0.17
+"LR scaled","Combined","47",200,0.165898126788657,0.16
+"LR scaled","Combined","48",200,0.17239171534959,0.16
+"LR scaled","Combined","49",200,0.154194083673528,0.13
+"LR scaled","Combined","50",200,0.202087753475241,0.175
+"LR scaled","Combined","overall",4100,0.148161722454453,0.11219512195122
+"ComBat LR","Blood donors","14",100,0.0660556851867988,0.02
+"ComBat LR","Blood donors","17",100,0.110772874045449,0.06
+"ComBat LR","Blood donors","18",100,0.0857192400659527,0.03
+"ComBat LR","Blood donors","19",100,0.166415161888104,0.1
+"ComBat LR","Blood donors","20",100,0.14893269728841,0.1
+"ComBat LR","Blood donors","21",100,0.124851526698229,0.08
+"ComBat LR","Blood donors","22",100,0.119701028947536,0.06
+"ComBat LR","Blood donors","23",100,0.162259104864272,0.12
+"ComBat LR","Blood donors","24",100,0.0926689210113068,0.06
+"ComBat LR","Blood donors","25",100,0.122803334017917,0.08
+"ComBat LR","Blood donors","30",100,0.182193212429748,0.17
+"ComBat LR","Blood donors","31",100,0.115596860994026,0.09
+"ComBat LR","Blood donors","32",100,0.163541530906098,0.14
+"ComBat LR","Blood donors","33",100,0.151604906878705,0.12
+"ComBat LR","Blood donors","34",100,0.20792121322264,0.19
+"ComBat LR","Blood donors","45",100,0.199879682086423,0.17
+"ComBat LR","Blood donors","46",100,0.288819128934459,0.27
+"ComBat LR","Blood donors","47",100,0.223170153821609,0.22
+"ComBat LR","Blood donors","48",100,0.186909505577882,0.17
+"ComBat LR","Blood donors","49",100,0.147322176412792,0.12
+"ComBat LR","Blood donors","50",100,0.190866899899501,0.17
+"ComBat LR","Blood donors","overall",2100,0.155143087865612,0.120952380952381
+"ComBat LR","Pregnant volunteers","17",100,0.0963637563643278,0.04
+"ComBat LR","Pregnant volunteers","18",100,0.146342887635768,0.08
+"ComBat LR","Pregnant volunteers","19",100,0.138717729046499,0.09
+"ComBat LR","Pregnant volunteers","20",100,0.122000293062884,0.07
+"ComBat LR","Pregnant volunteers","21",100,0.152346332955033,0.11
+"ComBat LR","Pregnant volunteers","22",100,0.0910911825298326,0.03
+"ComBat LR","Pregnant volunteers","23",100,0.123530711162244,0.09
+"ComBat LR","Pregnant volunteers","24",100,0.171435028552742,0.1
+"ComBat LR","Pregnant volunteers","25",100,0.131516998079314,0.08
+"ComBat LR","Pregnant volunteers","30",100,0.172542482157522,0.13
+"ComBat LR","Pregnant volunteers","31",100,0.144705629780553,0.11
+"ComBat LR","Pregnant volunteers","32",100,0.136317988901497,0.11
+"ComBat LR","Pregnant volunteers","33",100,0.148445498819833,0.1
+"ComBat LR","Pregnant volunteers","34",100,0.13870671061693,0.1
+"ComBat LR","Pregnant volunteers","45",100,0.110718552795195,0.09
+"ComBat LR","Pregnant volunteers","46",100,0.0892543455206769,0.06
+"ComBat LR","Pregnant volunteers","47",100,0.104880087512593,0.1
+"ComBat LR","Pregnant volunteers","48",100,0.153641760299307,0.14
+"ComBat LR","Pregnant volunteers","49",100,0.156295225041974,0.13
+"ComBat LR","Pregnant volunteers","50",100,0.207648616197312,0.18
+"ComBat LR","Pregnant volunteers","overall",2000,0.136825090851602,0.097
+"ComBat LR","Combined","14",100,0.0660556851867988,0.02
+"ComBat LR","Combined","17",200,0.103568315204889,0.05
+"ComBat LR","Combined","18",200,0.116031063850861,0.055
+"ComBat LR","Combined","19",200,0.152566445467302,0.095
+"ComBat LR","Combined","20",200,0.135466495175647,0.085
+"ComBat LR","Combined","21",200,0.138598929826631,0.095
+"ComBat LR","Combined","22",200,0.105396105738684,0.045
+"ComBat LR","Combined","23",200,0.142894908013258,0.105
+"ComBat LR","Combined","24",200,0.132051974782025,0.08
+"ComBat LR","Combined","25",200,0.127160166048615,0.08
+"ComBat LR","Combined","30",200,0.177367847293635,0.15
+"ComBat LR","Combined","31",200,0.13015124538729,0.1
+"ComBat LR","Combined","32",200,0.149929759903797,0.125
+"ComBat LR","Combined","33",200,0.150025202849269,0.11
+"ComBat LR","Combined","34",200,0.173313961919785,0.145
+"ComBat LR","Combined","45",200,0.155299117440809,0.13
+"ComBat LR","Combined","46",200,0.189036737227568,0.165
+"ComBat LR","Combined","47",200,0.164025120667101,0.16
+"ComBat LR","Combined","48",200,0.170275632938594,0.155
+"ComBat LR","Combined","49",200,0.151808700727383,0.125
+"ComBat LR","Combined","50",200,0.199257758048406,0.175
+"ComBat LR","Combined","overall",4100,0.146207479566095,0.109268292682927
