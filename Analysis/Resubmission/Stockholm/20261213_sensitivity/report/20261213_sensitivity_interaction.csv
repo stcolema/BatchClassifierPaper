@@ -1,0 +1,29 @@
+"spec","batch","batch_name","class","feature","gamma_mean","gamma_lower","gamma_upper"
+"mvt_labels_out_interaction",1,"200702","seronegative","SPIKE",0.0372738565329747,-0.0127468105866558,0.0886291619327842
+"mvt_labels_out_interaction",1,"200702","seronegative","RBD",0.0339366699159154,-0.0309548027811984,0.111633397710606
+"mvt_labels_out_interaction",1,"200702","seropositive","SPIKE",-0.0372738565329748,-0.0886291619327844,0.0127468105866557
+"mvt_labels_out_interaction",1,"200702","seropositive","RBD",-0.0339366699159153,-0.111633397710606,0.030954802781198
+"mvt_labels_out_interaction",2,"200923","seronegative","SPIKE",0.0907748889294833,0.0515434002210636,0.132702866099035
+"mvt_labels_out_interaction",2,"200923","seronegative","RBD",0.282123436641249,0.22531926352606,0.340985306250611
+"mvt_labels_out_interaction",2,"200923","seropositive","SPIKE",-0.0907748889294836,-0.132702866099035,-0.0515434002210639
+"mvt_labels_out_interaction",2,"200923","seropositive","RBD",-0.282123436641249,-0.34098530625061,-0.22531926352606
+"mvt_labels_out_interaction",3,"201007","seronegative","SPIKE",-0.149694141057559,-0.200880326280232,-0.0971702441885805
+"mvt_labels_out_interaction",3,"201007","seronegative","RBD",-0.150823033371255,-0.219362997354777,-0.0820681842032133
+"mvt_labels_out_interaction",3,"201007","seropositive","SPIKE",0.149694141057559,0.0971702441885805,0.200880326280231
+"mvt_labels_out_interaction",3,"201007","seropositive","RBD",0.150823033371255,0.0820681842032133,0.219362997354777
+"mvt_labels_out_interaction",4,"201216","seronegative","SPIKE",0.132764590169012,0.100274233418485,0.163153978416355
+"mvt_labels_out_interaction",4,"201216","seronegative","RBD",0.175261363263322,0.130767994741639,0.218013160590959
+"mvt_labels_out_interaction",4,"201216","seropositive","SPIKE",-0.132764590169012,-0.163153978416355,-0.100274233418485
+"mvt_labels_out_interaction",4,"201216","seropositive","RBD",-0.175261363263323,-0.21801316059096,-0.130767994741639
+"mvt_labels_out_interaction",5,"Blood Donors","seronegative","SPIKE",0.0146289334022176,-0.0464437467342754,0.0741612365398323
+"mvt_labels_out_interaction",5,"Blood Donors","seronegative","RBD",-0.120772547818664,-0.194964416068603,-0.0510933920639791
+"mvt_labels_out_interaction",5,"Blood Donors","seropositive","SPIKE",-0.0146289334022174,-0.0741612365398322,0.0464437467342754
+"mvt_labels_out_interaction",5,"Blood Donors","seropositive","RBD",0.120772547818663,0.0510933920639779,0.194964416068602
+"mvt_labels_out_interaction",6,"COVID+","seronegative","SPIKE",-0.18699068757518,-0.253662203808735,-0.122847394258845
+"mvt_labels_out_interaction",6,"COVID+","seronegative","RBD",-0.280272391788026,-0.348074904020918,-0.211355991893724
+"mvt_labels_out_interaction",6,"COVID+","seropositive","SPIKE",0.186990687575181,0.122847394258845,0.253662203808735
+"mvt_labels_out_interaction",6,"COVID+","seropositive","RBD",0.280272391788026,0.211355991893724,0.348074904020918
+"mvt_labels_out_interaction",7,"Pregnant volunteers","seronegative","SPIKE",0.0612425595990517,1.27030827439193e-05,0.124149428280209
+"mvt_labels_out_interaction",7,"Pregnant volunteers","seronegative","RBD",0.0605465031574597,-0.0299672607796452,0.147196089333702
+"mvt_labels_out_interaction",7,"Pregnant volunteers","seropositive","SPIKE",-0.0612425595990518,-0.124149428280208,-1.27030827441415e-05
+"mvt_labels_out_interaction",7,"Pregnant volunteers","seropositive","RBD",-0.0605465031574595,-0.147196089333702,0.0299672607796457
