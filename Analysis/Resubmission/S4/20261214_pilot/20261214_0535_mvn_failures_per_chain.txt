@@ -1,0 +1,24 @@
+== d4_fit_P1_9005_5.rds 
+ chain 1: obsLL  -1273.1 (sd   2.8) pos.share(all items) 0.126 | mu1 (-2.26, -2.53) mu2 (-0.37, -0.60) | sd1 (0.27, 0.25) sd2 (0.73, 0.60) | w2 0.114
+ chain 2: obsLL  -1273.2 (sd   3.0) pos.share(all items) 0.109 | mu1 (-2.33, -2.37) mu2 (-0.21, -0.32) | sd1 (0.28, 0.28) sd2 (0.48, 0.54) | w2 0.097
+ chain 3: obsLL  -1273.1 (sd   3.0) pos.share(all items) 0.109 | mu1 (-2.32, -2.39) mu2 (-0.19, -0.35) | sd1 (0.28, 0.28) sd2 (0.48, 0.54) | w2 0.096
+ chain 4: obsLL  -1272.3 (sd   2.6) pos.share(all items) 0.126 | mu1 (-2.23, -2.46) mu2 (-0.35, -0.54) | sd1 (0.28, 0.25) sd2 (0.74, 0.61) | w2 0.115
+== d4_fit_P2_9003_3.rds 
+ chain 1: obsLL  -1237.6 (sd  10.4) pos.share(all items) 0.127 | mu1 (-2.51, -2.31) mu2 (-0.47, -0.46) | sd1 (0.28, 0.28) sd2 (0.30, 0.44) | w2 0.115
+ chain 2: obsLL  -1215.7 (sd   3.6) pos.share(all items) 0.142 | mu1 (-2.50, -2.32) mu2 (-0.57, -0.66) | sd1 (0.27, 0.29) sd2 (0.44, 0.70) | w2 0.131
+ chain 3: obsLL  -1242.0 (sd   2.8) pos.share(all items) 0.124 | mu1 (-2.45, -2.31) mu2 (-0.39, -0.41) | sd1 (0.28, 0.27) sd2 (0.27, 0.39) | w2 0.111
+ chain 4: obsLL  -1242.0 (sd   2.8) pos.share(all items) 0.124 | mu1 (-2.44, -2.30) mu2 (-0.38, -0.40) | sd1 (0.28, 0.28) sd2 (0.27, 0.39) | w2 0.112
+== d4_fit_P2_9005_1.rds 
+ chain 1: obsLL   -809.8 (sd   4.4) pos.share(all items) 0.134 | mu1 (-2.33, -2.43) mu2 (-0.30, -0.46) | sd1 (0.22, 0.22) sd2 (0.31, 0.40) | w2 0.123
+ chain 2: obsLL   -809.9 (sd   4.5) pos.share(all items) 0.134 | mu1 (-2.34, -2.41) mu2 (-0.30, -0.44) | sd1 (0.22, 0.22) sd2 (0.31, 0.40) | w2 0.123
+ chain 3: obsLL   -810.5 (sd   4.2) pos.share(all items) 0.134 | mu1 (-2.33, -2.42) mu2 (-0.29, -0.46) | sd1 (0.22, 0.22) sd2 (0.31, 0.40) | w2 0.123
+ chain 4: obsLL   -798.5 (sd   4.0) pos.share(all items) 0.125 | mu1 (-2.32, -2.40) mu2 (-0.22, -0.37) | sd1 (0.23, 0.22) sd2 (0.22, 0.30) | w2 0.113
+== d4_fit_P2_9012_5.rds 
+ chain 1: obsLL   -968.6 (sd   7.4) pos.share(all items) 0.129 | mu1 (-2.40, -2.35) mu2 (-0.60, -0.76) | sd1 (0.26, 0.27) sd2 (0.57, 0.75) | w2 0.117
+ chain 2: obsLL   -968.3 (sd   6.3) pos.share(all items) 0.130 | mu1 (-2.43, -2.36) mu2 (-0.63, -0.78) | sd1 (0.26, 0.27) sd2 (0.58, 0.76) | w2 0.118
+ chain 3: obsLL   -970.9 (sd   7.0) pos.share(all items) 0.125 | mu1 (-2.45, -2.35) mu2 (-0.61, -0.70) | sd1 (0.26, 0.27) sd2 (0.54, 0.71) | w2 0.113
+ chain 4: obsLL   -970.0 (sd   6.6) pos.share(all items) 0.126 | mu1 (-2.44, -2.35) mu2 (-0.61, -0.72) | sd1 (0.26, 0.27) sd2 (0.56, 0.73) | w2 0.114
+d4_fit_P1_9005_5.rds failed kept 1 2 3 4 rhat_ll 1.008 ess_ll 806 rhat_th 1.758 ess_th 6 
+d4_fit_P2_9003_3.rds failed kept 1 2 3 4 rhat_ll 1.456 ess_ll 8 rhat_th 1.755 ess_th 6 
+d4_fit_P2_9005_1.rds failed kept 1 2 3 4 rhat_ll 1.460 ess_ll 8 rhat_th 1.624 ess_th 7 
+d4_fit_P2_9012_5.rds failed kept 1 2 3 4 rhat_ll 1.042 ess_ll 90 rhat_th 1.049 ess_th 80 
